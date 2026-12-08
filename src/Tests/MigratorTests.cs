@@ -1,6 +1,6 @@
 public class MigratorTests
 {
-    static string ScenariosDir => Path.Combine(ProjectFiles.SolutionDirectory, "Scenarios");
+    static string ScenariosDir => ProjectFiles.SolutionDirectory + "Scenarios";
 
     static void CopyDirectory(string source, string destination)
     {
