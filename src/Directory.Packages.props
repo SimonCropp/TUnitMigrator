@@ -6,8 +6,8 @@
   <ItemGroup>
     <PackageVersion Include="CommandLineParser" Version="2.9.1" />
     <PackageVersion Include="NuGet.Protocol" Version="8.0.0" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.192" />
-    <PackageVersion Include="ProjectFiles" Version="1.6.0" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.193" />
+    <PackageVersion Include="ProjectFiles" Version="1.7.0" />
     <PackageVersion Include="Serilog" Version="4.4.2" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
     <PackageVersion Include="Serilog.Sinks.File" Version="8.0.0" />
