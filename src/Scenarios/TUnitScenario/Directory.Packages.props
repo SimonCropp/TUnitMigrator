@@ -4,6 +4,6 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="TUnit" Version="1.95.1" />
-    <PackageVersion Include="Verify.TUnit" Version="33.9.3" />
+    <PackageVersion Include="Verify.TUnit" Version="33.9.4" />
   </ItemGroup>
 </Project>
