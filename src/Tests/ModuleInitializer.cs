@@ -3,6 +3,7 @@ static partial class ModuleInitializer
     [ModuleInitializer]
     public static void Init()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         VerifierSettings.AddScrubber(ScrubPackageVersions);
         VerifierSettings.AddScrubber(ScrubSdkVersion);
     }
