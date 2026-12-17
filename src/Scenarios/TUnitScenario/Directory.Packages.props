@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="TUnit" Version="1.95.0" />
-    <PackageVersion Include="Verify.TUnit" Version="33.9.2" />
+    <PackageVersion Include="TUnit" Version="1.95.1" />
+    <PackageVersion Include="Verify.TUnit" Version="33.9.3" />
   </ItemGroup>
 </Project>
